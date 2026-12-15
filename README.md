@@ -93,17 +93,19 @@ Each folder contains its MATLAB scripts (`.m`), Simulink models (`.slx`) or Filt
 - [`four_channel_alzheimers_mci_eeg_classification.m`](06-EEG-Signal-Processing-and-Classification/four_channel_alzheimers_mci_eeg_classification.m): Applies `50 Hz` notch filtering and 5-band decomposition across 4 EEG channels (`Fs = 128 Hz`) for **Normal**, **MCI** (mild cognitive impairment), and **AD** (Alzheimer's disease) subjects ([Mendeley 4-channel EEG dataset](https://data.mendeley.com/datasets/sgzbgwjfkr/5)), concatenates the `4 x 6 = 24` features per subject, and compares KNN (`k = 3, 5`) against a two-layer `[15 10]` MLP on Normal vs. MCI and Normal vs. AD.
 
 > [!NOTE]
-> The raw EEG datasets (`EEG_data.mat`, `normal.mat`, `MCI.mat`, and `AD.mat`, ~42 MB total) are excluded from the repository and ignored by `.gitignore`. Place them inside `06-EEG-Signal-Processing-and-Classification/` before running the two EEG scripts.
+> The raw EEG datasets (`EEG_data.mat`, `Normal.mat` / `normal.mat`, `MCI.mat`, and `AD.mat`, ~42 MB total) are excluded from the repository and ignored by `.gitignore`. Place them inside `06-EEG-Signal-Processing-and-Classification/` before running the two EEG scripts.
 
 ---
 
-## What Was Left Out
+## Excluded Files & How to Run
 
 To keep the repository small (`~7.3 MB` instead of `>70 MB`), temporary and oversized files were left out and added to [`.gitignore`](.gitignore):
 
-- Simulink build caches (`slprj/`, `*.slxc`) and MATLAB autosave backups (`*.asv`).
-- External `.mat` EEG datasets (`normal.mat`, `AD.mat`, `MCI.mat`, `EEG_data.mat`).
-- Large `.fig` files (`51.fig`), duplicate music/voice `.mp3`/`.wav` recordings and generated output audio, stock test photos used in 2D FFT tests, repetitive piano-melody scripts, and the raw `.docx` lab reports (their diagrams and plots are saved directly in each folder's `figures/` directory).
+- **Simulink caches & backups:** `slprj/`, `*.slxc`, and `*.asv` autosave files.
+- **EEG `.mat` datasets:** Place `EEG_data.mat` and `Normal.mat` (or `normal.mat`), `MCI.mat`, and `AD.mat` in `06-EEG-Signal-Processing-and-Classification/`.
+- **Local audio/image test files & reports:** Large `.fig` files (`51.fig`), duplicate/generated `.mp3`/`.wav` clips, stock photos, repetitive piano-melody exercises, and the raw `.docx` reports (their diagrams and plots are saved in each folder's `figures/` directory). For scripts that read local `.wav` or `.jpg` test inputs (`homayoon.wav`, `my_voice.wav`, `echo.wav`, `DialedSequence_*.wav`, `5.jpg`, `6.jpg`), drop your own test files into that folder or change the filename at the top of the script (`brian_and_stef_2chan16K.wav` and `data/*.dat` are already included).
+
+**MATLAB toolboxes used:** MATLAB & Simulink, Signal Processing Toolbox, DSP System Toolbox, Image Processing Toolbox (folder `04`), Symbolic Math Toolbox (folder `03`), and Wavelet / Statistics and Machine Learning / Deep Learning Toolboxes (folder `06`).
 
 ---
 
