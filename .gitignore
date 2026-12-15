@@ -1,0 +1,28 @@
+# MATLAB & Simulink build caches and autosaves
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.slx.autosave
+*.slx.r20*
+*.mdl.autosave
+*.mex*
+*.p
+*~
+
+# Heavy binary datasets, serialized MATLAB figures, and generated audio outputs
+*.mat
+*.fig
+*recovered*.wav
+*watermarked*.wav
+ringing_effect.wav
+*.mp3
+
+# Word report drafts / temporary lock files
+~$*.docx
+*.tmp
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
