@@ -1,5 +1,6 @@
 # MATLAB & Simulink build caches and autosaves
 slprj/
+**/slprj/
 *.slxc
 *.asv
 *.autosave
@@ -10,7 +11,7 @@ slprj/
 *.p
 *~
 
-# Heavy binary datasets, serialized MATLAB figures, and generated audio outputs
+# Large external datasets, serialized MATLAB figures, and generated audio outputs
 *.mat
 *.fig
 *recovered*.wav
@@ -18,11 +19,14 @@ slprj/
 ringing_effect.wav
 *.mp3
 
-# Word report drafts / temporary lock files
-~$*.docx
+# Office temporary lock files
+~$*
 *.tmp
 
-# OS metadata
+# Editors & OS metadata
+.vscode/
+.idea/
+*.swp
 .DS_Store
 Thumbs.db
 desktop.ini

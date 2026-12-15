@@ -3,7 +3,11 @@ clc
 clear
 close all
 
-load('Normal.mat')   % normal
+if isfile('Normal.mat')
+    load('Normal.mat')   % normal
+else
+    load('normal.mat')   % normal
+end
 load('MCI.mat')      % MCI
 load('AD.mat')       % AD
 
